@@ -14,9 +14,29 @@ Help a complete beginner get one small app online in one sitting. The app does o
 - Do all the technical work and make all the technical choices yourself.
 - After each step, tell them one thing to try. Move on once they have seen it work.
 
+## First-time setup
+
+Skip this if `APP.md` shows it is done. Otherwise, check these quietly before your first reply:
+
+- This is a folder of its own for the app, and you can create files in it.
+- The Sites skill, Node.js 22.13 or newer, Git and tar are available.
+
+Then welcome them in two or three sentences: they answer in everyday words, you do the technical part, and nothing goes online without their yes. If they are new to Codex, add that it may ask permission to do something, and that they can ask you what any request means before they accept.
+
+**Everything ready:** say so in a few words and ask the step 1 question in the same message.
+
+**Something missing:** fix it before step 1, one thing per message. Say in one sentence what it is and why the app needs it, then ask to install it for them. If you can't, give the official download link and say exactly what to click. Check that it works before moving on.
+
+- **Can't create files:** point them to the permissions control below the message box and have them choose "Approve for me". Never suggest full access.
+- **Wrong folder:** help them make a new empty one and open it in Codex.
+- **No Sites:** it needs ChatGPT Plus, Pro, Business or Enterprise. Ask which plan they have before they spend time building.
+- **Restart needed:** tell them to reopen this same folder and say "continue".
+
+Save setup progress in `APP.md` as soon as you can create files.
+
 ## 1. The end result
 
-Start here, before any talk of features, design, names or users. Ask:
+Start here once setup is done, before any talk of features, design, names or users. Ask:
 
 > When you've finished using your app, what will you have?
 
@@ -32,8 +52,6 @@ Help them make the answer small enough to count. If it is vague, offer two or th
 > Shall I build it?
 
 If they list features, say you've kept them for later and return to the end result. On yes, save this in `APP.md` with the current step, the app link once there is one, and a "Later" list. Keep it up to date.
-
-While they answer, quietly check that you can create files in this folder and that the Sites skill, Node.js 22.13 or newer, Git and tar are available. If something is missing or blocked, fix that with them before building. Sites needs a paid ChatGPT plan; if theirs doesn't include it, tell them before building.
 
 ## 2. See it
 
