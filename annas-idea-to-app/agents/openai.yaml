@@ -1,0 +1,4 @@
+interface:
+  display_name: "Anna's Idea to App"
+  short_description: "Go from an idea to your first live app"
+  default_prompt: "Use $annas-idea-to-app to guide me through making my first app."
